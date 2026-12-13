@@ -1,0 +1,28 @@
+{
+  "name": "kinopoisk-mcp",
+  "version": "1.0.0",
+  "description": "Remote MCP server (Claude custom connector) for the Kinopoisk Unofficial API, on Cloudflare Workers",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc",
+    "test": "npm run build --silent && node test/mock.test.mjs",
+    "build": "wrangler deploy --dry-run --outdir dist"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261210.1",
+    "typescript": "^7.0.2",
+    "wrangler": "^4.173.1"
+  },
+  "private": true,
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oblassov/kinopoisk-mcp"
+  }
+}

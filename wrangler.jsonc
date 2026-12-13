@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kinopoisk-mcp",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true }
+  // Secrets (never commit them): KINOPOISK_API_KEY, MCP_PATH_SECRET
+  // Set with: npx wrangler secret put <NAME>
+}
